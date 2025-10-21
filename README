@@ -1,0 +1,38 @@
+web_ban_giay/
+│
+├── trang_chu.php                → Trang chủ
+├── san_pham.php                 → Danh sách sản phẩm
+├── chi_tiet_san_pham.php        → Trang chi tiết sản phẩm
+├── gio_hang.php                 → Giỏ hàng
+├── thanh_toan.php               → Trang thanh toán
+│
+├── xac_thuc/                    → Các trang đăng nhập/đăng ký
+│   ├── dang_nhap.php
+│   ├── dang_ky.php
+│   └── dang_xuat.php
+│
+├── quan_tri/                    → Trang quản trị (admin)
+│   ├── trang_chu.php            → Trang tổng quan (dashboard)
+│   ├── ql_san_pham.php          → Quản lý sản phẩm
+│   ├── ql_don_hang.php          → Quản lý đơn hàng
+│   └── ql_tai_khoan.php         → Quản lý tài khoản người dùng
+│
+├── thanh_phan_chung/            → Các phần dùng chung
+│   ├── ket_noi_csdl.php         → Kết nối cơ sở dữ liệu
+│   ├── dau_trang.php            → Header chung
+│   ├── cuoi_trang.php           → Footer chung
+│   └── ham_dung_chung.php       → Hàm dùng chung (functions)
+│
+├── tai_nguyen/                  → Tài nguyên tĩnh (CSS, JS, hình ảnh)
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── admin.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── gio_hang.js
+│   └── hinh_anh/
+│       ├── san_pham/
+│       └── bieu_tuong/
+│
+└── du_lieu/
+    └── csdl_shop_giay.sql       → File SQL tạo cơ sở dữ liệu

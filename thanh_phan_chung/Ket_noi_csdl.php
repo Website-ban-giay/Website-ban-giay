@@ -1,14 +1,15 @@
 <?php
-$severname = "localhost";
-$username = "root";
-$password = "";
-$database = "shop_giay";
+$may_chu = "localhost";
+$nguoi_dung = "root";
+$mat_khau = "";
+$co_so_du_lieu = "shop_giay";
 
-$conn = mysqli_connect($severname,$username,$password,$database);
+$Ket_noi = mysqli_connect($may_chu,$nguoi_dung,$mat_khau,$co_so_du_lieu);
 
-if (!$conn){
+if (!$Ket_noi){
     die("kết nối thất bại " . mysqli_connect_error());
 
-} else 
-    echo"Kết nối thành công";
+} else {echo"Kết nối thành công";};
+
+
 ?>
